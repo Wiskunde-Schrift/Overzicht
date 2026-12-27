@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:26:03.008840+00:00",
+  "generated_at": "2026-12-27T01:12:14.005136+00:00",
   "events": [
     {
       "title": "Ontwikkeldag",
@@ -24,6 +24,11 @@
     {
       "title": "Goede Vrijdag en Pasen",
       "date": "2027-03-26",
+      "time": null
+    },
+    {
+      "title": "Meivakantie",
+      "date": "2027-04-26",
       "time": null
     }
   ]
